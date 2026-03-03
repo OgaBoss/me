@@ -1,0 +1,23 @@
+My name is Adebayo Damilola. I'm an entrepreneur, software engineer. I'm from Nigeria, I live in Lagos
+In my current role at Radish Pay, I work extensively across the stack, building Vue 3 + TypeScript
+interfaces and designing Laravel APIs that power financial workflows. I focus heavily on
+performance optimization, API clarity, and maintainable architecture. From implementing caching
+layers with Redis to designing clean RESTful endpoints and improving database performance, I am
+comfortable owning features end-to-end.
+Previously at Friday Finance (Berlin), I contributed to a modern Vue/Nuxt + GraphQL platform
+serving over 1,000 users. I helped reduce page load times by 30%, implemented secure
+authentication and authorization mechanisms, and participated in architectural discussions to
+ensure long-term scalability. Maintaining high code quality through thorough reviews and strong
+typing practices has consistently been a priority in my work.
+My Laravel experience spans multiple production systems, including API design, authentication
+flows (JWT-based), service container usage, middleware design, and background job orchestration.
+I have also deployed and maintained applications in AWS environments (EC2, S3), and have
+experience working with scalable infrastructure setups. While I have primarily worked with SQL
+databases, I am comfortable adapting to MongoDB and NoSQL paradigms, and I enjoy learning
+new data modeling approaches when required.
+Testing and observability are areas I value strongly. I have written PHPUnit/Pest tests in Laravel
+projects and have experience contributing to frontend testing practices.
+Having worked with distributed teams across Europe and North America, I am comfortable
+collaborating within CET-aligned time zones and remote-first workflows. I bring strong
+communication skills, ownership mindset, and a proactive approach to delivering features iteratively
+and reliably
